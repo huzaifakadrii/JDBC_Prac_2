@@ -89,7 +89,7 @@ public class interview_simp_ {
         }
     }
 
-    // reads a text field and handles the ' character
+
     static String value(JTextField field) {
         return field.getText().replace("'", "''");
     }
